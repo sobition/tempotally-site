@@ -31,10 +31,17 @@
 <p class="date">TempoTally for iOS · 27 December 2026</p>
 <p>TempoTally is a free practice app by Kition Labs in the Netherlands. You can practise without an account. As the developer, I am responsible for the data processing described here for the app and developer support.</p>
 <h3>Your practice library</h3>
-<p>TempoTally saves instruments, exercises, notes, session times, achievements and preferences on your device so you can review your practice. The current version keeps optional practice analytics off. I cannot look up your practice history.</p>
+<p>TempoTally saves instruments, exercises, notes, session times, achievements and preferences on your device so you can review your practice. I cannot look up your practice history.</p>
 <p>To remove the local library, delete the app from your device. Offloading keeps app data. Your device backup settings may keep additional copies. Backup files you export are readable, unencrypted files. The app can keep a temporary copy in its cache until another export or cache cleanup. Delete exported copies separately from the destinations you chose, including any cloud storage and trash.</p>
 <h3>Reminders and sound</h3>
 <p>If you allow notifications, your phone schedules practice reminders locally. Disable them in Settings or revoke notification permission in iOS. The metronome plays a built-in click. TempoTally does not record your practice.</p>
+<h3 id="analytics">Optional practice analytics</h3>
+<p><strong>Practice analytics are off in the current release.</strong> TempoTally does not send your practice activity to PostHog or store a consent receipt in Supabase. Every feature works without sharing.</p>
+<p>We don’t sell your practice data, share it with advertisers or track you across other apps for advertising. Technical services such as Expo still process the information described below.</p>
+<p>If we offer optional analytics in a future version, we’ll explain what we collect, which providers receive it and how long we keep it before asking you to choose. You can decline and keep practising. Agreeing to analytics gives permission only for the use described. Reading this policy or using the app doesn’t opt you in.</p>
+<h3>What does the TestFlight preview mean?</h3>
+<p>The preview shows a possible future choice. Neither button records consent or sends activity. Opening the privacy link loads this website. The preview can appear again when you reopen the app.</p>
+<p>The proposed sharing would help us understand which practice tools people use and whether they return. A random code would connect visits on one installation. PostHog would process setup and practice events in the EU, and Supabase would store a record of permission. Both would receive your IP address during delivery. Practice notes, recordings and names would stay out of these reports. We would ask again before starting collection.</p>
 <h3>App updates</h3>
 <p>When the app opens it checks Expo for updates. Expo receives your network address, a random ID for this installation, software version details and, if an update fails, diagnostic information such as failed update IDs and launch errors. Expo uses these details to deliver updates, count active installations and diagnose failures. These checks run even when optional practice analytics are off.</p>
 <p>I rely on legitimate interests in keeping the app working and diagnosing faulty releases. Expo stores identifiers in request records and keeps raw launch error text for three days. See <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo's update disclosures</a> and <a href="https://expo.dev/privacy">Expo's privacy policy</a> for processing and retention details.</p>
